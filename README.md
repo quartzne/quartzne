@@ -1,4 +1,4 @@
-# hi there ☕
+# 라댕이귀엽다 ☕
 
 <img src="assets/coffee.png" align="right" width="240" alt="Quartz sipping iced coffee">
 
